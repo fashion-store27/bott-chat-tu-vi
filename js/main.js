@@ -325,10 +325,11 @@ const employeeBox = `
         }),
         (e.socNumber = [
             
+
+   
 {
     text:
-        "เลขนำโชคของคุณคือ " + "8" +
-        " ซึ่งหมายความว่าในช่วงเดือน " +
+        "เลขนำโชคของคุณคือ 8 ซึ่งหมายความว่าในวันที่ " +
         (() => {
             const nextMonth = new Date();
             nextMonth.setDate(1);
@@ -340,11 +341,13 @@ const employeeBox = `
                 "กันยายน", "ตุลาคม", "พฤศจิกายน", "ธันวาคม"
             ];
 
-            return monthA[nextMonth.getMonth()] + " พ.ศ. " +
+            return "8 " +
+                monthA[nextMonth.getMonth()] + " " +
                 (nextMonth.getFullYear() + 543);
         })() +
         " ชีวิตของคุณจะเปลี่ยนไปในทางที่ดีขึ้น"
 },
+
 
         ]),
         (e.Forms = function (t) {
