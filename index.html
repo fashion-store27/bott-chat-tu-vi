@@ -1,4 +1,27 @@
-<html lang="EN"><head><link href="https://fonts.googleapis.com/css?family=Open+Sans&amp;display=swap" rel="stylesheet"></head><body>F
+<html lang="EN"><head><link href="https://fonts.googleapis.com/css?family=Open+Sans&amp;display=swap" rel="stylesheet"><!-- Meta Pixel Code (Dual Pixel) -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '3311835079025202');
+fbq('init', '1069991812648450');
+fbq('track', 'PageView');
+</script>
+<noscript>
+  <img height="1" width="1" style="display:none"
+       src="https://www.facebook.com/tr?id=3311835079025202&ev=PageView&noscript=1"/>
+  <img height="1" width="1" style="display:none"
+       src="https://www.facebook.com/tr?id=1069991812648450&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+</head>
+<body>
 
 
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
@@ -4111,4 +4134,43 @@ Do sự khác biệt tạm thời về chức năng, bạn có thể gặp lỗi
             </div>
     
     </div>
-    </body></html>
+    <script>
+$(document).ready(function () {
+  var firedChatStart = false;
+
+  // 1. Khi người dùng tương tác/chọn đáp án trong vùng chat
+  $(document).on('click', '.chat-content-list button, .chat-content-list .reply-btn, .chat-content-list img, .chat-content-list .option', function () {
+    if (!firedChatStart) {
+      firedChatStart = true;
+      fbq('trackCustom', 'ChatbotStart', {
+        bot_name: 'mor_chang'
+      });
+    }
+    fbq('trackCustom', 'ChatbotStepClick', {
+      clicked_text: $.trim($(this).text() || $(this).attr('alt') || 'chat_item')
+    });
+  });
+
+  // 2. Khi người dùng bấm nút CTA chuyển sang trang lucky (#cont_form / .btn-primary)
+  $('#cont_form').on('submit', function (e) {
+    var form = this;
+    var eventId = 'lead_' + Date.now() + '_' + Math.random().toString(36).substring(2, 8);
+
+    fbq('track', 'Lead', {
+      content_name: 'MorChang_Chatbot_CTA',
+      destination_url: $(form).attr('action') || ''
+    }, { eventID: eventId });
+
+    e.preventDefault();
+    setTimeout(function () {
+      if (typeof form.submit === 'function') {
+        HTMLFormElement.prototype.submit.call(form);
+      } else {
+        window.location.href = $(form).attr('action');
+      }
+    }, 150);
+  });
+});
+</script>
+    </body>
+    </html>
