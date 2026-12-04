@@ -198,7 +198,7 @@ const employeeBox = `
                         { text: "ฉันจะจัดทำเครื่องรางพิเศษเพื่อคุณโดยเฉพาะ พร้อมปลุกพลังแห่งโชคลาภและเสริมพลังด้านบวก เพื่อช่วยเปิดรับสิ่งดี ๆ และลดอุปสรรคในชีวิต ฉันอยากเห็นคุณสวมสร้อยข้อมือนี้ด้วยรอยยิ้ม มีชีวิตที่เต็มไปด้วยความสุข ความมั่นคง และความมั่งคั่งที่คุณใฝ่ฝัน " },
 {text: `
   <div style="display: flex; flex-direction: column; align-items: center;">
-    <img width="200px" src="img/pro.png" style="margin-bottom: 10px;">
+    <img width="200px" src="img/vong1.png" style="margin-bottom: 10px;">
   </div>
   <div style="text-align: center; margin-top: 10px;">
   สร้อยข้อมือหัวใจพระสูตร
@@ -284,7 +284,7 @@ const employeeBox = `
                         { text: " ฉันจะจัดทำเครื่องรางพิเศษสำหรับคุณโดยเฉพาะ เพื่อเสริมพลังบวก ปัดเป่าสิ่งไม่ดี และดึงดูดโชคลาภเข้ามา ฉันอยากเห็นคุณสวมสร้อยข้อมือนี้ด้วยรอยยิ้ม มีเงินทองมั่งคั่ง ปราศจากความกังวล และมีความสุขกับชีวิตที่ร่ำรวยอย่างที่เคยฝันไว้ " },
 {text: `
   <div style="display: flex; flex-direction: column; align-items: center;">
-    <img width="200px" src="img/pro.png" style="margin-bottom: 10px;">
+    <img width="200px" src="img/vong1.png" style="margin-bottom: 10px;">
   </div>
   <div style="text-align: center; margin-top: 10px;">
 กำไลพระสูตรหัวใจ เพียง
