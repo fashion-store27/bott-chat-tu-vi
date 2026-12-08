@@ -6,17 +6,6 @@ const employeeBox = `
 
 <div class="employee-avatar-wrap">
 
-<img src="img/kol1.jpg" alt="" width="100" height="100" class="employee-avatar">
-
-</div>
-
-<p class="employee-name">หมอช้าง ทศพร ศรีตุลา</p>
-
-<p class="employee-des">ผู้ติดตาม 2.2 ล้าน คน • กำลังติดตาม 8 คน</p>
-
-<button class="follow-btn">Follow</button>
-
-</div>
 
 `;
 
