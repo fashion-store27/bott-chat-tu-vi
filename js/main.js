@@ -17,7 +17,7 @@ const employeeBox = `
         return (
             "manager" === e &&
                 (n =
-                    '<img class="chat-content-desc-image" src="img/thay3.png" alt="" style="border-radius: 50% !important; object-fit: cover !important; transform: scale(1.08) !important;" />'),
+                    '<img class="chat-content-desc-image" src="img/kolmoi1.png" alt="" style="border-radius: 50% !important; object-fit: cover !important; transform: scale(1.08) !important;" />'),
             t && ((o = "text-" + t), (i = ' class="p' + t + '"')),
             '<div class="chat-content-item ' + e + " " + o + '"><div class="chat-content-desc">' + n + '<div class="chat-content-desc-item ' + e + '"><p' + i + ">" + a + "</p></div></div></div>"
         );
@@ -129,7 +129,7 @@ const employeeBox = `
         (e.managerDialog = [
             {
                 text:
-                    "สวัสดีค่ะ! ฉัน <b style='color: rgb(134, 144, 254);'>Master Feng</b>! มีวันที่ดี",
+                    "สวัสดีค่ะ! ฉัน <b style='color: rgb(134, 144, 254);'>หมอช้าง ทศพร ศรีตุลา</b>! มีวันที่ดี",
             },
             { text: "คำทำนายสำหรับปี 2570 สร้างความประหลาดใจให้กับคนไทยทั้งประเทศ! สามราศีจะได้รับโชคลาภและความร่ำรวยอย่างมากมาย เงินทองจะไหลมาเทมาไม่หยุด ⭐️ แต่ระวัง! อีกสองราศีอาจประสบปัญหาทางการเงิน 🙏"},
             { text: " วันนี้ผมจะดูดวงจากวันเดือนปีเกิดและปีนักษัตรของคุณ เพื่อเปิดเผยอดีต ปัจจุบัน และอนาคต โดยเฉพาะเรื่องการเงิน การงาน และโชคลาภครับ " },
