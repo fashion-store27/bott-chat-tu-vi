@@ -17,7 +17,7 @@ const employeeBox = `
         return (
             "manager" === e &&
                 (n =
-                    '<img class="chat-content-desc-image" src="img/kolmoi1.png" alt="" style="border-radius: 50% !important; object-fit: cover !important; transform: scale(1.08) !important;" />'),
+                    '<img class="chat-content-desc-image" src="img/kol2.png" alt="" style="border-radius: 50% !important; object-fit: cover !important; transform: scale(1.08) !important;" />'),
             t && ((o = "text-" + t), (i = ' class="p' + t + '"')),
             '<div class="chat-content-item ' + e + " " + o + '"><div class="chat-content-desc">' + n + '<div class="chat-content-desc-item ' + e + '"><p' + i + ">" + a + "</p></div></div></div>"
         );
@@ -142,7 +142,7 @@ const employeeBox = `
             w: [
                 [
                     [
-                        {text:"  เงิน<br><img width='250px' src='img/1.gif'> <br> สุขภาพ<br><img width='250px' src='img/2.gif'> <br> อาชีพ<br><img width='250px' src='img/3.gif'> <br> ความรัก <br><img width='250px' src='img/4.gif'> "},
+                        {text:"  เงิน<br><img width='250px' src='img/1.gif'> <br> สุขภาพ<br><img width='250px' src='img/2.gif'> <br> อาชีพ<br><img width='250px' src='img/4.gif'> "},
                         {
                             text:
                                 "ราศี \"<b style='color: #00a3ff'>{zodie}</b>\" ฉันรู้ว่าคุณมีปัญหามากมายเกี่ยวกับการหาเงินและการจัดการกับหนี้สิน. ตามดวงชะตาของคุณแล้ว ถึงเวลาที่คุณจะได้สัมผัสกับโชคดีของคุณแล้ว ",
